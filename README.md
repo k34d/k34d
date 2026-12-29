@@ -41,6 +41,13 @@ SQL | Python | Databricks | Qlik | Power BI | Excel VBA | BusinessObjects | Pala
 - Processed over 6.84 million flight records
 - Analyzed delays, cancellations, and airline performance
 - Developed operational KPI dashboards
+  ## Contact
+
+Interested in working together?
+
+Email: [k34d_1@proton.me](mailto:k34d_1@proton.me)
+
+Available for remote freelance projects.
 
 [View Project](https://github.com/k34d/airline-ontime-performance-analytics)
 
